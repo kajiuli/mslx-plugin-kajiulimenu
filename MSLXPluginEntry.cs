@@ -14,7 +14,7 @@ public class MSLXPluginEntry : IPlugin
     public string Id => "mslx-plugin-kajiuli-menu";
     public string Name => "Kajiuli 菜单";
     public string Description => "把 Kajiuli 系列插件（QQ 机器人、KOOK 互通、客户端同步……）收进侧边栏同一个「Kajiuli」一级菜单里，插件再多也不占地方。";
-    public string Version => "1.0.1";
+    public string Version => "1.0.0";
     public string Icon => "icon.png";
     public string MinSDKVersion => "1.8.0";
     public string Developer => "kajiuli";
