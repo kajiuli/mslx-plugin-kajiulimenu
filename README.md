@@ -23,6 +23,12 @@ dotnet build -c Release
 
 只需上传 `mslx.plugin.kajiulimenu.dll` 到面板「插件管理」即可，不带任何额外运行时 dll。
 
+## 注意
+
+前端文件靠 `Microsoft.Extensions.FileProviders.Embedded` 生成的嵌入文件清单被宿主读取，
+这个包**必须**留在 csproj 里（`ExcludeAssets="runtime"`，不用随插件分发 dll），
+否则面板会报「部分插件加载失败（Kajiuli 菜单），已跳过」，`/plugins/{id}/{version}/*` 全部 404。
+
 ## 目录
 
 ```

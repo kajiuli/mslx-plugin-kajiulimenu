@@ -93,7 +93,7 @@ const children = await buildMenu().catch((e) => {
 
 export const pluginConfig = {
     name: SELF_ID,
-    version: '1.0.0',
+    version: '1.0.1',
     routes: [
         {
             // 自带路径，避免和其它插件的 /kajiuli 撞车
